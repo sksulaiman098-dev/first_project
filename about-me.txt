@@ -6,3 +6,4 @@ Today I learned about repositories and commits.
 
 My dream is to become a developer.
 Today I learned how to use Git commands.
+I am now learning Git Pull.
